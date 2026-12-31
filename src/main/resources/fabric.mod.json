@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpfenster",
+  "version": "1.0.0",
+  "name": "MozoMo PvP Mod",
+  "description": "Fenster-Mod: Totem-Pop, liegende Items, Item Model, Small Items",
+  "environment": "client",
+  "mixins": ["pvpfenster.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21" }
+}

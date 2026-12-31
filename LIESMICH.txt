@@ -1,0 +1,13 @@
+MozoMo PvP Mod - Fabric-Mod fuer Minecraft 1.21.11
+
+JAR bauen (ohne Programme zu installieren):
+1. ZIP entpacken.
+2. Auf github.com ein neues Repository anlegen und den INHALT des Ordners "MozoMo-PvP-Mod" hochladen
+   (auch den Ordner .github - auf dem Mac mit Cmd+Shift+Punkt sichtbar machen).
+3. Reiter "Actions" -> Lauf "Mod bauen" abwarten -> unten "MozoMo-PvP-Mod" herunterladen.
+4. Die ZIP entpacken und MozoMo-PvP-Mod-1.0.0.jar (nicht "-sources") in den mods-Ordner legen.
+
+Alternativ lokal: Java 21 und Gradle 9.2.1 installieren, im Ordner "gradle build" ausfuehren.
+
+Im Spiel: Fabric Loader 0.18 oder neuer. Fabric API ist nicht noetig.
+Rechte Umschalttaste oeffnet das Fenster, ESC schliesst es.
